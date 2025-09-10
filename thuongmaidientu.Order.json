@@ -1,0 +1,27 @@
+[{
+  "_id": 1001,
+  "ProductId": 101,
+  "Total": 20000000,
+  "Quantity": 1,
+  "DateBuy": {
+    "$date": "2025-05-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": 1002,
+  "ProductId": 102,
+  "Total": 56000000,
+  "Quantity": 2,
+  "DateBuy": {
+    "$date": "2025-05-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": 1003,
+  "ProductId": 103,
+  "Total": 7000000,
+  "Quantity": 2,
+  "DateBuy": {
+    "$date": "2025-05-03T00:00:00.000Z"
+  }
+}]

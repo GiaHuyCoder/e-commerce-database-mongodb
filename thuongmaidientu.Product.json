@@ -1,0 +1,24 @@
+[{
+  "_id": 101,
+  "ProductName": "iPhone 14",
+  "Category": 1,
+  "Price": 20000000,
+  "QuantityInStock": 15,
+  "Status": "Còn hàng"
+},
+{
+  "_id": 102,
+  "ProductName": "MacBook Air M2",
+  "Category": 2,
+  "Price": 28000000,
+  "QuantityInStock": 10,
+  "Status": "Còn hàng"
+},
+{
+  "_id": 103,
+  "ProductName": "Tai nghe AirPods",
+  "Category": 3,
+  "Price": 3500000,
+  "QuantityInStock": 25,
+  "Status": "Còn hàng"
+}]
